@@ -1,0 +1,15 @@
+# 编译生成文件
+[Bb]in/
+[Oo]bj/
+dist/
+*.user
+*.suo
+.vs/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 临时文件
+*.bak
+*.tmp
